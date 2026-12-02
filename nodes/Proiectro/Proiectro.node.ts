@@ -3344,17 +3344,6 @@ export class Proiectro implements INodeType {
 						},
 					)) as IDataObject;
 
-				} else if (resource === 'kpi' && operation === 'proposals_without_activity') {
-					responseData = (await this.helpers.httpRequestWithAuthentication.call(
-						this,
-						'proiectroApi',
-						{
-							method: 'GET',
-							url: `${apiBase}/kpi/proposals_without_activity`,
-							json: true,
-						},
-					)) as IDataObject;
-
 				} else if (resource === 'kpi' && operation === 'queue_health') {
 					responseData = (await this.helpers.httpRequestWithAuthentication.call(
 						this,

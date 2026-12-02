@@ -83,12 +83,6 @@ export const kpiOperations: INodeProperties[] = [
 				description: 'Projects at risk of missing their targets',
 			},
 			{
-				name: 'Proposals Without Activity',
-				value: 'proposals_without_activity',
-				action: 'Get proposals without activity',
-				description: 'Proposals with no recent sales activity',
-			},
-			{
 				name: 'Queue Health',
 				value: 'queue_health',
 				action: 'Get queue health',
@@ -110,7 +104,7 @@ export const kpiOperations: INodeProperties[] = [
 				name: 'Stale Proposals',
 				value: 'stale_proposals',
 				action: 'Get stale proposals',
-				description: 'Proposals with no recent stage change',
+				description: 'Open proposals with no recent sales activity',
 			},
 			{
 				name: 'Team Workload',

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.0
+
+25 resources, 203 operations, 156 trigger events.
+
+### Changes
+
+- **KPI > Proposals Without Activity** is removed. Use **KPI > Stale Proposals**, which now returns the
+  open proposals with no recent sales activity. In its output `daysInStage` is now
+  `daysWithoutActivity`, and `oldestDaysInStage` is now `oldestDaysWithoutActivity`.
+- The **KPI** operations judge by the thresholds the workspace set for itself, where it set them.
+
 ## 0.7.0
 
 25 resources, 204 operations, 156 trigger events.
